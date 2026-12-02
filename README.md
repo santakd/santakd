@@ -94,5 +94,7 @@ Crafted exclusively for MacOS 💻
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/santakd/santakd/output/github-contribution-grid-snake.svg">
 </picture>
 
+<br>
+<hr>
 
 🖖 Cheers and keep your services fast, observable, and boring in all the right ways.

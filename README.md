@@ -12,7 +12,7 @@ I love designing and crafting tools that make systems smarter, teams faster, and
  
 [https://barshasantak.github.io/macapps/](https://barshasantak.github.io/macapps/)
 
-Crafted exclusively for MacOS 💻
+Engineered natively for macOS from the ground up 💻
  
 ---
 

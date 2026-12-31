@@ -73,7 +73,7 @@ Engineered natively for macOS from the ground up 💻
 - Designing and scaling systems is my **superpower;** 🚀
 - I collect **Hot Wheels and Dinky cars** — because performance isn’t just for services, it's for die-cast too. 🏎️🔥
     
-  Who knew tiny engines could teach so much about speed?
+  *Who knew tiny engines could teach so much about speed?*
 
 ---
 
@@ -95,6 +95,7 @@ Engineered natively for macOS from the ground up 💻
 </picture>
 
 <br>
+
 <hr>
 
 🖖 Cheers and keep your services fast, observable, and boring in all the right ways.
